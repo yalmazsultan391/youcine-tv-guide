@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yalmazsultan391.github.io/youcine-tv-guide/sitemap.xml
