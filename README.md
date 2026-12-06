@@ -1,10 +1,17 @@
 # YouCine TV Guide
 
-A clean, mobile-friendly guide website about the YouCine TV streaming app:
+A clean, professional, mobile-friendly guide website about the YouCine TV streaming app:
 APK download and install guides for Android, Firestick, Android TV and PC,
 app updates and problem fixes.
 
 Live website: https://yalmazsultan391.github.io/youcine-tv-guide/
+
+## Languages Used
+
+- HTML5 (semantic tags: header, nav, main, section, article, footer)
+- CSS3 (custom properties, flexbox, CSS grid, mobile-first responsive design)
+- Vanilla JavaScript (mobile menu, FAQ accordion, screenshot gallery, sticky header,
+  back-to-top button, contact form demo). No framework, no external libraries.
 
 ## Pages
 
@@ -18,7 +25,8 @@ Live website: https://yalmazsultan391.github.io/youcine-tv-guide/
 
 Every page has on-page SEO: a unique meta title and meta description,
 one H1 heading, proper H2 structure, image alt text and internal links.
-A sitemap (sitemap.xml) and robots.txt are included.
+A sitemap (sitemap.xml) and robots.txt are included. All screenshots are real
+screenshots of the YouCine TV app, in the assets/ folder.
 
 ## Note
 
