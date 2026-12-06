@@ -27,6 +27,9 @@ Every page has on-page SEO: a unique meta title and meta description,
 one H1 heading, proper H2 structure, image alt text and internal links.
 A sitemap (sitemap.xml) and robots.txt are included. All screenshots are real
 screenshots of the YouCine TV app, in the assets/ folder.
+The header logo and download-card thumbnail use the real YouCine TV app icon,
+taken from the official APK (res/mipmap-xxxhdpi/ic_logo.png, v1.17.6), saved as
+assets/youcine-app-icon.png. The browser tab icon is the same real icon.
 
 ## Note
 
